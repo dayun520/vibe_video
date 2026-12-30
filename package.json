@@ -1,0 +1,16 @@
+{
+  "name": "vibe-video",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "esbuild": "0.25.0",
+    "puppeteer-core": "24.10.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.290",
+    "three": "0.175.0"
+  }
+}
